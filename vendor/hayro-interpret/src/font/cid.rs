@@ -391,7 +391,7 @@ impl Type0Font {
             FontType::Cff(c) => {
                 if let Some(character) = glyph.to_u32().checked_sub(COMPOSITE_GLYPH_BASE).and_then(char::from_u32)
                     && let Some(name) = glyph_names::get_reverse(character)
-                    && let Some(path) = composed_outline(name, self.is_italic(), |part| {
+                    && let Some(path) = composed_outline(name, self.is_italic(), None, |part| {
                         c.glyph_index_by_name(part).map(|g| c.outline_glyph(g))
                     })
                 {
