@@ -158,7 +158,7 @@
       "path": "src/filter/jbig2.rs",
       "source_sha256": "0ac3c16e02cb13f2d5fe401edd35949320662906c3906cb39fe743acd5e32b09",
       "source_git_blob": "d87253f536e6b8ac18323f1f06164b516ad775df",
-      "sha256": "3a7e05b9fd87db8afae1ce7379dd767d2233aa59fa11e1e3d22f298849e62b98"
+      "sha256": "aff26f517e5c6901f9653a5aa7bcdcfca4832baf733513b3f292f21f45bb57d5"
     },
     {
       "path": "src/filter/jpx.rs",
@@ -176,7 +176,7 @@
       "path": "src/filter/mod.rs",
       "source_sha256": "0af7145ab16b15b7a60c4b57efecb9bd5fd0cfdc9bb5f9388abb695386e63e49",
       "source_git_blob": "06bda29487d62c25dc39c1ee109091cb17e3867f",
-      "sha256": "3878f4510c026512b3221fb34785ca288579264b80f36e08486c735aa6fa284e"
+      "sha256": "3ece40b619cb6453a1fb2edfd859d6b586d85f6678699bcb6d8820e9f216c723"
     },
     {
       "path": "src/filter/run_length.rs",
