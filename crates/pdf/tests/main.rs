@@ -17,6 +17,7 @@ mod plates;
 mod print_color;
 mod settings;
 mod testing_pdf;
+mod truetype_loca_last_glyph;
 mod unicode_writing;
 mod upstream_compatibility;
 mod upstream_raster;
