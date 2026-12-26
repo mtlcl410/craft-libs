@@ -13,6 +13,7 @@ mod image_default_spaces;
 mod interpretation;
 mod knockout;
 mod knockout_backdrop;
+mod open_type_font_subtype;
 mod plates;
 mod print_color;
 mod settings;
