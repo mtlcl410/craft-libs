@@ -11,6 +11,7 @@ mod filters;
 mod font_tables;
 mod image_default_spaces;
 mod interpretation;
+mod jbig2_images;
 mod knockout;
 mod knockout_backdrop;
 mod plates;
