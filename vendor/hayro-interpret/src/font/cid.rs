@@ -424,7 +424,7 @@ impl Type0Font {
                 };
                 if let Some(character) = glyph.to_u32().checked_sub(COMPOSITE_GLYPH_BASE).and_then(char::from_u32)
                     && let Some(name) = glyph_names::get_reverse(character)
-                    && let Some(path) = composed_outline(name, italic, |part| {
+                    && let Some(path) = composed_outline(name, italic, None, |part| {
                         c.glyph_index_by_name(part).map(|g| c.outline_glyph(g))
                     })
                 {
